@@ -1,0 +1,7 @@
+location,time,vehicle_count,speed
+Chennai,2026-01-01 08:00,120,35
+Chennai,2026-01-01 09:00,200,25
+Chennai,2026-01-01 10:00,180,30
+Chennai,2026-01-01 18:00,250,20
+Chennai,2026-01-01 19:00,300,18
+Chennai,2026-01-01 20:00,220,22
